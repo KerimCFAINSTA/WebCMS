@@ -1,0 +1,19 @@
+includes/bdd.php
+
+# Uploads
+img/images_articles/*
+!img/images_articles/.gitkeep
+img/photo_profil/*
+!img/photo_profil/.gitkeep
+
+# Système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
