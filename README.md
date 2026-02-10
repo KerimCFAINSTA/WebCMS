@@ -3,7 +3,7 @@
 ![PHP](https://img.shields.io/badge/PHP-8.2-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-10.4-orange)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-4.x-purple)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 Application web de gestion de contenu (CMS) complète développée avec architecture MVC en PHP. Système de blog professionnel avec backoffice SB Admin 2, éditeur WYSIWYG TinyMCE, validation email PHPMailer et gestion multi-rôles.
 
