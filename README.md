@@ -1,4 +1,4 @@
-# 📝 WebCMS - Système de Gestion de Contenu
+# WebCMS - Système de Gestion de Contenu
 
 ![PHP](https://img.shields.io/badge/PHP-8.2-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-10.4-orange)
@@ -7,16 +7,16 @@
 
 Application web de gestion de contenu (CMS) complète développée avec architecture MVC en PHP. Système de blog professionnel avec backoffice SB Admin 2, éditeur WYSIWYG TinyMCE, validation email PHPMailer et gestion multi-rôles.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-### 🔐 Système d'Authentification Complet
-- ✅ Inscription avec validation email obligatoire (PHPMailer)
-- ✅ Connexion sécurisée avec hashage bcrypt
-- ✅ Récupération de mot de passe par email
-- ✅ Gestion de profils utilisateur avec photo
-- ✅ Système de tokens sécurisés
+### Système d'Authentification Complet
+- Inscription avec validation email obligatoire (PHPMailer)
+- Connexion sécurisée avec hashage bcrypt
+- Récupération de mot de passe par email
+- Gestion de profils utilisateur avec photo
+- Système de tokens sécurisés
 
-### 👥 Gestion Multi-Rôles
+### Gestion Multi-Rôles
 - **Admin** : Accès total (articles, catégories, commentaires, utilisateurs)
 - **Auteur** : Création/édition de ses propres articles
 - **Membre** : Consultation et commentaires uniquement
@@ -24,25 +24,25 @@ Application web de gestion de contenu (CMS) complète développée avec architec
 Détection automatique des changements de rôle avec modal Bootstrap.
 
 ### 📰 Gestion des Articles
-- ✅ Création avec éditeur WYSIWYG (TinyMCE)
-- ✅ Upload d'images sécurisé
-- ✅ Système de brouillons/publications
-- ✅ Catégorisation des articles
-- ✅ Tags et mots-clés
-- ✅ Recherche multi-critères
+- Création avec éditeur WYSIWYG (TinyMCE)
+- Upload d'images sécurisé
+- Système de brouillons/publications
+- Catégorisation des articles
+- Tags et mots-clés
+- Recherche multi-critères
 
 ### 💬 Système de Commentaires
-- ✅ Ajout de commentaires authentifiés
-- ✅ Modération par les admins
-- ✅ Suppression de commentaires inappropriés
+- Ajout de commentaires authentifiés
+- Modération par les admins
+- Suppression de commentaires inappropriés
 
-### 📊 Dashboard Administrateur
-- ✅ Statistiques en temps réel (SB Admin 2)
-- ✅ Graphiques et métriques
-- ✅ Gestion complète des utilisateurs
-- ✅ Vue d'ensemble de l'activité
+### Dashboard Administrateur
+- Statistiques en temps réel (SB Admin 2)
+- Graphiques et métriques
+- Gestion complète des utilisateurs
+- Vue d'ensemble de l'activité
 
-## 🛠️ Stack Technique
+## Stack Technique
 
 **Backend**
 - PHP 8.2
@@ -65,7 +65,7 @@ Détection automatique des changements de rôle avec modal Bootstrap.
 - Apache 2.4
 - XAMPP 8.2 (développement)
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 ```
 webcms/
@@ -105,7 +105,7 @@ webcms/
 └── fonctions.php              # Fonctions globales
 ```
 
-## 📊 Base de Données
+## Base de Données
 
 ### Table UTILISATEURS
 ```sql
@@ -148,7 +148,7 @@ webcms/
 - nom_categorie (VARCHAR 250)
 ```
 
-## 🚀 Installation
+## Installation
 
 ### Prérequis
 - PHP 8.2 ou supérieur
@@ -217,7 +217,7 @@ chmod 755 img/photo_profil
 - Email : `membre@webcms.com`
 - Mot de passe : (voir dans la BDD après import)
 
-## 💻 Utilisation
+## Utilisation
 
 ### Créer un article (Admin/Auteur)
 
@@ -252,9 +252,9 @@ chmod 755 img/photo_profil
 3. Statut : **Brouillon** (en attente validation admin)
 4. Admin peut publier l'article
 
-## 🔒 Sécurité
+## Sécurité
 
-### ✅ Mesures Implémentées
+### Mesures Implémentées
 - Requêtes préparées PDO (injection SQL)
 - Hashage bcrypt (password_hash/verify)
 - Output escaping (htmlspecialchars)
@@ -274,7 +274,7 @@ chmod 755 img/photo_profil
 - Limites de taille d'upload renforcées
 - Content Security Policy (CSP)
 
-## 🎨 Personnalisation
+## Personnalisation
 
 ### Changer les couleurs SB Admin 2
 
@@ -300,7 +300,7 @@ tinymce.init({
 });
 ```
 
-## 📝 Développement
+## Développement
 
 ### Ajouter une catégorie
 
@@ -328,7 +328,7 @@ ini_set('display_errors', 1);
 error_reporting(E_ALL);
 ```
 
-## 🐛 Problèmes Courants
+## Problèmes Courants
 
 ### Les emails ne s'envoient pas
 - Vérifier les credentials SMTP dans `PHPMailer/sendmail.php`
@@ -350,7 +350,7 @@ error_reporting(E_ALL);
 - Chemin correct dans `ajouter_article.php`
 - Connexion internet (CDN)
 
-## 🎯 Roadmap
+## Roadmap
 
 ### Fonctionnalités Futures
 - [ ] API REST pour application mobile
@@ -373,7 +373,7 @@ error_reporting(E_ALL);
 - [ ] Lazy loading images
 - [ ] Compression assets (Webpack)
 
-## 🤝 Contribution
+## Contribution
 
 Les contributions sont les bienvenues ! Pour contribuer :
 
@@ -383,16 +383,10 @@ Les contributions sont les bienvenues ! Pour contribuer :
 4. Push vers la branche (`git push origin feature/AmazingFeature`)
 5. Ouvrir une Pull Request
 
-## 📄 Licence
-
-Ce projet est sous licence MIT. Voir [LICENSE](LICENSE) pour plus de détails.
-
 ## 👨‍💻 Auteur
 
-**kerim** - Étudiant BTS SIO SLAM 2ème année  
-🏢 Alternance : Abby Ambers  
-📧 Contact : [kocakerim98@gmail.com]  
-🌐 Portfolio : [webkmagency.fr](https://webkmagency.fr)
+**Kerim** - Étudiant BTS SIO SLAM 2ème année  
+🌐 Portfolio : kocait.fr
 
 ## 🙏 Remerciements
 
@@ -407,4 +401,3 @@ Ce projet est sous licence MIT. Voir [LICENSE](LICENSE) pour plus de détails.
 
 ⭐ **Si ce projet vous a aidé, n'hésitez pas à lui donner une étoile !**
 
-💬 **Des questions ?** Ouvrez une [issue](https://github.com/kerim/webcms/issues)
